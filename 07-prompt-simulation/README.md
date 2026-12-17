@@ -8,7 +8,7 @@ Requires Python 3.10+ and its standard library. Run from this directory. Preview
 python3 simulate.py responses responses.json --dry-run
 ```
 
-Set `PHONIC_API_KEY` securely in your environment, then omit `--dry-run` to send the request. Generations consume API usage. Responses is experimental and requires workspace enablement; a 404 can indicate missing access.
+Set `PHONIC_API_KEY` securely in your environment, then omit `--dry-run` to send the request. Generations consume API usage.
 
 For recorded turns, replace the ID with a completed assistant item from a conversation whose transcripts are retained:
 

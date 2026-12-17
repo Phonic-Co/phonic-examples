@@ -43,8 +43,6 @@ def main():
             print(json.dumps(json.load(response), indent=2))
     except HTTPError as error:
         print(f"Phonic returned HTTP {error.code}: {error.read().decode(errors='replace')}", file=sys.stderr)
-        if error.code == 404 and args.mode == "responses":
-            print("Responses is experimental; verify that your workspace has access.", file=sys.stderr)
         sys.exit(1)
     except (URLError, TimeoutError) as error:
         print(f"Request failed; no automatic retry: {error}", file=sys.stderr)
