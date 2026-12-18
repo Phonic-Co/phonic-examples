@@ -20,6 +20,6 @@ The browser live preview is read-only monitoring, not a microphone conversation.
 
 Install the [official Phonic skills/plugin](https://github.com/Phonic-Co/skills) for MCP setup, replay and Responses workflows, live steering, and voice selection. The API MCP is `https://mcp.phonic.ai/mcp`; public documentation search is available separately at `https://docs.phonic.ai/_mcp/server`.
 
-Choose and preview voices on the [voices page](https://phonic.ai/voices). For live steering, use the documented `add_system_message` message on the active STS connection; it differs from updating a saved agent or watching the live monitoring socket.
+Choose and preview voices on the [voices page](https://phonic.ai/voices). For live steering, send the documented `add_system_message` message on the active STS connection, or, for phone and SIP calls, `POST /v1/conversations/{id}/control` from your backend. Either differs from updating a saved agent or watching the live monitoring socket.
 
 Follow each example's README for setup. Keep `PHONIC_API_KEY` on the server and out of browser code and commits. Outbound-call examples place real calls when executed; choose a recipient who expects the test. The prompt-simulation example includes a local `--dry-run` that makes no request.
